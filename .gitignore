@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+out/
+# Downloaded by setup.sh
+tools/yt-dlp/

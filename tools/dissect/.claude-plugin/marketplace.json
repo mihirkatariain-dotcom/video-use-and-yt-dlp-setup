@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dissect",
+  "description": "Reverse-engineer any video into a reusable blueprint for making similar videos.",
+  "owner": {
+    "name": "0xpratzyy",
+    "url": "https://github.com/0xpratzyy"
+  },
+  "plugins": [
+    {
+      "name": "dissect",
+      "description": "Reverse-engineer any video (YouTube, Shorts, TikTok, Instagram Reels, X and more) into a frame-accurate blueprint: every cut and transition in frames, camera moves, type sizes, palette, beat grid and cues, transcript and voice, frame sheets, a timeline JSON and ready-to-paste build prompts. Then score your rebuild against it.",
+      "version": "3.0.0",
+      "source": "./plugins/dissect",
+      "category": "productivity",
+      "keywords": [
+        "video",
+        "youtube",
+        "tiktok",
+        "instagram",
+        "content-creation"
+      ]
+    }
+  ]
+}
